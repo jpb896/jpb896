@@ -1,7 +1,5 @@
-- 👋 Hi, I’m @jpb896!
-- 👀 I’m interested in app development and design
-- 🌱 I’m currently learning Kotlin, C# and Java
-- 🕓 Time zone: GMT/GMT+1
+👋 Hi, I’m @jpb896, just a random person out there attempting kernel backports, Android platform development (through building custom ROMs/OSes), Android app development and Windows app development.
+Aside from software development, I enjoy making YouTube videos on my two tech-focused YouTube channels (https://www.youtube.com/@jpb-1223 and https://www.youtube.com/@Anaheim-u7z), often filled with tutorials, attempts to do atypical things, the sporadic unboxing and more!
 
 <!---
 jpb896/jpb896 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
